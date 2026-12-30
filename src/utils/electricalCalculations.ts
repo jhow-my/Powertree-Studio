@@ -1294,7 +1294,7 @@ export function getCableMvPerAmpMeter(
  * ΔV (Volts) = (mV/A/m * Ib * Length_m) / 1000
  * % Drop = (ΔV / V_system) * 100%
  * Standard Limits (IEC 60364-5-52 / BS 7671):
- * - Sub-mains / Feeders: Recommended <= 2.5% to 3.0%, Acceptable <= 4.0%, Exceeded > 4.0%
+ * - Sub-mains / Feeders: Recommended <= 3.5%, Acceptable <= 4.0%, Exceeded > 4.0%
  */
 export function calculateVoltageDrop(
   cableSize: string,
@@ -1317,7 +1317,7 @@ export function calculateVoltageDrop(
   let status: 'OPTIMAL' | 'ACCEPTABLE' | 'EXCEEDED' = 'OPTIMAL';
   if (voltageDropPercent > 4.0) {
     status = 'EXCEEDED';
-  } else if (voltageDropPercent > 2.5) {
+  } else if (voltageDropPercent > 3.5) {
     status = 'ACCEPTABLE';
   }
 
@@ -1378,7 +1378,7 @@ export function getDbVoltageDropValidation(
   let status: 'OPTIMAL' | 'ACCEPTABLE' | 'EXCEEDED' = 'OPTIMAL';
   if (cumulativeVdPercent > 4.0 || dbVdPercent > allowableLimit) {
     status = 'EXCEEDED';
-  } else if (cumulativeVdPercent > 2.5) {
+  } else if (cumulativeVdPercent > 3.5) {
     status = 'ACCEPTABLE';
   }
 
@@ -1429,7 +1429,7 @@ export function getSubDbVoltageDropValidation(
   let status: 'OPTIMAL' | 'ACCEPTABLE' | 'EXCEEDED' = 'OPTIMAL';
   if (cumulativeVdPercent > 4.0 || vdPercent > allowableLimit) {
     status = 'EXCEEDED';
-  } else if (cumulativeVdPercent > 2.5) {
+  } else if (cumulativeVdPercent > 3.5) {
     status = 'ACCEPTABLE';
   }
 
@@ -1472,7 +1472,7 @@ export function getCableBusductVoltageDropValidation(
   let status: 'OPTIMAL' | 'ACCEPTABLE' | 'EXCEEDED' = 'OPTIMAL';
   if (vdPercent > 4.0) {
     status = 'EXCEEDED';
-  } else if (vdPercent > 2.5) {
+  } else if (vdPercent > 3.5) {
     status = 'ACCEPTABLE';
   }
 

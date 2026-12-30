@@ -930,8 +930,8 @@ export const DbView: React.FC<DbViewProps> = ({
                             className="px-1.5 py-0.5 text-[10px] font-mono font-semibold bg-emerald-50 dark:bg-[#032616] text-emerald-700 dark:text-[#34d399] border border-emerald-400 dark:border-[#34d399]/50 inline-flex items-center gap-1 leading-none whitespace-nowrap"
                             title={
                               isFedFromSubDb && upstreamBoardCode
-                                ? `Within allowable limit of ≤ ${allowableLimit.toFixed(2)}% (4.00% max MSB minus ${parentVdPercent.toFixed(2)}% upstream via ${upstreamBoardCode}). Total cumulative drop from MSB: ${cumulativeVdPercent.toFixed(2)}% (≤ 2.5% optimal).`
-                                : `Fed directly from MSB. Within recommended 2.5% feeder drop limit (IEC 60364-5-52 / BS 7671).`
+                                ? `Within allowable limit of ≤ ${allowableLimit.toFixed(2)}% (4.00% max MSB minus ${parentVdPercent.toFixed(2)}% upstream via ${upstreamBoardCode}). Total cumulative drop from MSB: ${cumulativeVdPercent.toFixed(2)}% (≤ 3.5% optimal).`
+                                : `Fed directly from MSB. Within recommended 3.5% feeder drop limit (IEC 60364-5-52 / BS 7671).`
                             }
                           >
                             <CheckCircle2 className="w-3 h-3 text-emerald-600 dark:text-[#34d399]" />

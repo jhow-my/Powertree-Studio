@@ -1384,7 +1384,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                             </span>
                             <span
                               className={`px-1.5 py-0.2 text-[9px] font-semibold inline-flex items-center gap-0.5 border shrink-0 ${
-                                (cb.voltageDropPercent ?? 0) <= 2.5
+                                (cb.voltageDropPercent ?? 0) <= 3.5
                                   ? 'bg-emerald-50 dark:bg-[#032616] text-emerald-700 dark:text-[#34d399] border-emerald-400 dark:border-[#34d399]/50'
                                   : (cb.voltageDropPercent ?? 0) <= 4.0
                                   ? 'bg-amber-50 dark:bg-[#1a1303] text-amber-800 dark:text-[#ffb800] border-amber-400 dark:border-[#ffb800]/50'
@@ -1392,7 +1392,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                               }`}
                               title={`Fed directly from MSB (${currentMsb.code}). Allowable drop limit: ≤ 4.00%. Remaining for downstream Sub-DBs/DBs: ${Math.max(0, 4.0 - (cb.voltageDropPercent ?? 0)).toFixed(2)}%.`}
                             >
-                              {(cb.voltageDropPercent ?? 0) <= 2.5 ? (
+                              {(cb.voltageDropPercent ?? 0) <= 3.5 ? (
                                 <CheckCircle2 className="w-2.5 h-2.5 text-emerald-700 dark:text-[#34d399] shrink-0" />
                               ) : (cb.voltageDropPercent ?? 0) <= 4.0 ? (
                                 <AlertTriangle className="w-2.5 h-2.5 text-amber-700 dark:text-[#ffb800] shrink-0" />
@@ -1400,7 +1400,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                                 <AlertTriangle className="w-2.5 h-2.5 text-rose-700 dark:text-[#fb7185] shrink-0" />
                               )}
                               <span>
-                                {(cb.voltageDropPercent ?? 0) <= 2.5
+                                {(cb.voltageDropPercent ?? 0) <= 3.5
                                   ? '≤ 4% OK'
                                   : (cb.voltageDropPercent ?? 0) <= 4.0
                                   ? '≤ 4% Pass'
@@ -1550,7 +1550,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                             </span>
                             <span
                               className={`px-1.5 py-0.2 text-[9px] font-semibold inline-flex items-center gap-0.5 border shrink-0 ${
-                                (sb.voltageDropPercent ?? 0) <= 2.5
+                                (sb.voltageDropPercent ?? 0) <= 3.5
                                   ? 'bg-emerald-50 dark:bg-[#032616] text-emerald-700 dark:text-[#34d399] border-emerald-400 dark:border-[#34d399]/50'
                                   : (sb.voltageDropPercent ?? 0) <= 4.0
                                   ? 'bg-amber-50 dark:bg-[#1a1303] text-amber-800 dark:text-[#ffb800] border-amber-400 dark:border-[#ffb800]/50'
@@ -1558,7 +1558,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                               }`}
                               title={`Fed directly from MSB (${currentMsb.code}). Allowable drop limit: ≤ 4.00%. Remaining for DBs: ${Math.max(0, 4.0 - (sb.voltageDropPercent ?? 0)).toFixed(2)}%.`}
                             >
-                              {(sb.voltageDropPercent ?? 0) <= 2.5 ? (
+                              {(sb.voltageDropPercent ?? 0) <= 3.5 ? (
                                 <CheckCircle2 className="w-2.5 h-2.5 text-emerald-700 dark:text-[#34d399] shrink-0" />
                               ) : (sb.voltageDropPercent ?? 0) <= 4.0 ? (
                                 <AlertTriangle className="w-2.5 h-2.5 text-amber-700 dark:text-[#ffb800] shrink-0" />
@@ -1566,7 +1566,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                                 <AlertTriangle className="w-2.5 h-2.5 text-rose-700 dark:text-[#fb7185] shrink-0" />
                               )}
                               <span>
-                                {(sb.voltageDropPercent ?? 0) <= 2.5
+                                {(sb.voltageDropPercent ?? 0) <= 3.5
                                   ? '≤ 4% OK'
                                   : (sb.voltageDropPercent ?? 0) <= 4.0
                                   ? '≤ 4% Pass'
@@ -1722,7 +1722,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                             </span>
                             <span
                               className={`px-1.5 py-0.2 text-[9px] font-semibold inline-flex items-center gap-0.5 border shrink-0 ${
-                                (db.voltageDropPercent ?? 0) <= 2.5
+                                (db.voltageDropPercent ?? 0) <= 3.5
                                   ? 'bg-emerald-50 dark:bg-[#032616] text-emerald-700 dark:text-[#34d399] border-emerald-400 dark:border-[#34d399]/50'
                                   : (db.voltageDropPercent ?? 0) <= 4.0
                                   ? 'bg-amber-50 dark:bg-[#1a1303] text-amber-800 dark:text-[#ffb800] border-amber-400 dark:border-[#ffb800]/50'
@@ -1730,7 +1730,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                               }`}
                               title={`Fed directly from MSB (${currentMsb.code}). Allowable drop limit: ≤ 4.00%`}
                             >
-                              {(db.voltageDropPercent ?? 0) <= 2.5 ? (
+                              {(db.voltageDropPercent ?? 0) <= 3.5 ? (
                                 <CheckCircle2 className="w-2.5 h-2.5 text-emerald-700 dark:text-[#34d399] shrink-0" />
                               ) : (db.voltageDropPercent ?? 0) <= 4.0 ? (
                                 <AlertTriangle className="w-2.5 h-2.5 text-amber-700 dark:text-[#ffb800] shrink-0" />
@@ -1738,7 +1738,7 @@ export const MsbView: React.FC<MsbViewProps> = ({
                                 <AlertTriangle className="w-2.5 h-2.5 text-rose-700 dark:text-[#fb7185] shrink-0" />
                               )}
                               <span>
-                                {(db.voltageDropPercent ?? 0) <= 2.5
+                                {(db.voltageDropPercent ?? 0) <= 3.5
                                   ? '≤ 4% OK'
                                   : (db.voltageDropPercent ?? 0) <= 4.0
                                   ? '≤ 4% Pass'
